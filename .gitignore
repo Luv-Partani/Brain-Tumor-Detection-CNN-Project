@@ -1,14 +1,46 @@
-venv/
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment variables
 .env
 
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-*.keras
-
-*.h5
-
+# Operating System files
 .DS_Store
 Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Python compiled files
+*.pyo
+
+# Ignore large datasets (if any)
+brain_mri_data/
+dataset/
+data/
+
+# Ignore output files (optional)
+output/*.csv
+output/*.txt
